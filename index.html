@@ -238,34 +238,34 @@
             100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 202, 8, 0); }
         }
 
-        /* PWA BİLDİRİM BARI (ALT KISIM) */
+        /* PWA BİLDİRİM BARI (ALT KISIM - BÜYÜTÜLMÜŞ) */
         .pwa-banner {
-            position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%);
-            width: calc(100% - 100px); max-width: 430px; background: rgba(15, 15, 15, 0.96);
-            border: 1.5px solid var(--taxi-yellow); border-radius: 20px; padding: 10px 12px;
-            display: flex; align-items: center; gap: 10px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.85), 0 0 15px rgba(255, 202, 8, 0.2);
+            position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%);
+            width: calc(100% - 96px); max-width: 520px; background: rgba(15, 15, 15, 0.97);
+            border: 2px solid var(--taxi-yellow); border-radius: 24px; padding: 14px 16px;
+            display: flex; align-items: center; gap: 13px;
+            box-shadow: 0 14px 36px rgba(0, 0, 0, 0.9), 0 0 20px rgba(255, 202, 8, 0.28);
             z-index: 9990; box-sizing: border-box; transition: opacity 0.2s ease, transform 0.2s ease;
         }
         .pwa-banner.hidden { opacity: 0; pointer-events: none; transform: translate(-50%, 20px); }
         .pwa-icon-box {
-            width: 42px; height: 48px; background: var(--taxi-yellow); border-radius: 11px;
-            display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 0 12px rgba(255, 202, 8, 0.45);
+            width: 52px; height: 58px; background: var(--taxi-yellow); border-radius: 14px;
+            display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 0 14px rgba(255, 202, 8, 0.5);
         }
-        .pwa-icon-inner { width: 26px; height: 34px; background: #ffffff; border-radius: 6px; display: flex; align-items: center; justify-content: center; }
-        .pwa-icon-inner svg { width: 16px; height: 16px; stroke: #f59e0b; stroke-width: 3; }
+        .pwa-icon-inner { width: 32px; height: 40px; background: #ffffff; border-radius: 8px; display: flex; align-items: center; justify-content: center; }
+        .pwa-icon-inner svg { width: 20px; height: 20px; stroke: #f59e0b; stroke-width: 3; }
         .pwa-content { flex: 1; min-width: 0; text-align: left; }
-        .pwa-title { font-size: 14px; font-weight: 900; color: #ffffff; margin: 0 0 2px 0; line-height: 1.2; }
-        .pwa-desc { font-size: 11px; font-weight: 600; color: #d1d5db; margin: 0; line-height: 1.25; }
+        .pwa-title { font-size: 16.5px; font-weight: 900; color: #ffffff; margin: 0 0 3px 0; line-height: 1.2; }
+        .pwa-desc { font-size: 12.5px; font-weight: 600; color: #e5e7eb; margin: 0; line-height: 1.3; }
         .pwa-install-btn {
             background: linear-gradient(135deg, var(--taxi-yellow), var(--taxi-orange)); color: #000000;
-            border: none; border-radius: 12px; padding: 9px 12px; font-size: 11.5px; font-weight: 900;
-            cursor: pointer; white-space: nowrap; flex-shrink: 0; box-shadow: 0 4px 12px rgba(255, 202, 8, 0.35);
+            border: none; border-radius: 14px; padding: 11px 16px; font-size: 13px; font-weight: 900;
+            cursor: pointer; white-space: nowrap; flex-shrink: 0; box-shadow: 0 4px 14px rgba(255, 202, 8, 0.4);
         }
         .pwa-close-btn {
             background: rgba(255, 255, 255, 0.08); color: #9ca3af; border: 1px solid rgba(255, 255, 255, 0.14);
-            width: 24px; height: 24px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
-            font-size: 12px; font-weight: bold; cursor: pointer; flex-shrink: 0; padding: 0; line-height: 1;
+            width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+            font-size: 13px; font-weight: bold; cursor: pointer; flex-shrink: 0; padding: 0; line-height: 1;
         }
 
         /* İOS (İPHONE) MANUEL YÜKLEME MODALI CSS */
@@ -355,15 +355,15 @@
             .copy-instruction .arrow-up { width: 26px; height: 26px; margin-bottom: 2px; }
 
             .pwa-banner {
-                left: 10px; right: 66px; bottom: 10px; width: auto; max-width: none;
-                transform: none; padding: 8px 10px; gap: 8px; border-radius: 16px;
+                left: 10px; right: 64px; bottom: 12px; width: auto; max-width: none;
+                transform: none; padding: 11px 12px; gap: 10px; border-radius: 20px;
             }
             .pwa-banner.hidden { transform: translateY(20px); }
-            .pwa-icon-box { width: 36px; height: 42px; border-radius: 9px; }
-            .pwa-icon-inner { width: 22px; height: 28px; border-radius: 5px; }
-            .pwa-title { font-size: 12.5px; }
-            .pwa-desc { font-size: 10px; }
-            .pwa-install-btn { padding: 8px 10px; font-size: 10.5px; border-radius: 10px; }
+            .pwa-icon-box { width: 44px; height: 50px; border-radius: 12px; }
+            .pwa-icon-inner { width: 26px; height: 34px; border-radius: 6px; }
+            .pwa-title { font-size: 14px; }
+            .pwa-desc { font-size: 11px; }
+            .pwa-install-btn { padding: 10px 12px; font-size: 11.5px; border-radius: 12px; }
 
             .about-wrap { padding: 40px 0; } 
             .about-box { 
@@ -425,7 +425,7 @@
 
                 <div class="copy-number-wrapper" onclick="copyNumber(); gtag('event', 'conversion', {'send_to': 'AW-16894468875/iZ9vCNHC1aMaEIvG9Pc-'});" aria-label="Telefon Numarasını Kopyala">
                     <div class="copy-icon" aria-hidden="true">📋</div>
-                    <div class="number-text">+90 545 760 23 04</div>
+                    <div class="number-text">0545 760 23 04</div>
                     <div class="copy-feedback" id="copyFeedback">Kopyalandı</div>
                 </div>
 
@@ -557,7 +557,7 @@
             });
 
             window.copyNumber = function() {
-                const rawNumber = "+905457602304";
+                const rawNumber = "0545 760 23 04";
                 if (navigator.clipboard && window.isSecureContext) {
                     navigator.clipboard.writeText(rawNumber).then(showCopyFeedback).catch(fallbackCopy);
                 } else {
@@ -567,7 +567,7 @@
 
             function fallbackCopy() {
                 let textArea = document.createElement("textarea");
-                textArea.value = "+905457602304";
+                textArea.value = "0545 760 23 04";
                 textArea.style.position = "fixed";
                 textArea.style.left = "-999999px";
                 textArea.style.top = "-999999px";
