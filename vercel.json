@@ -10,5 +10,17 @@
         { "key": "Content-Security-Policy", "value": "frame-ancestors 'self';" }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/elazig/taksi",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/elazig",
+      "destination": "/",
+      "permanent": true
+    }
   ]
 }
