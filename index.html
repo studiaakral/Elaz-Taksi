@@ -3,11 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    
+
     <title>Elazığ-Taksi Fatih Çiçek | 7/24 VIP Ulaşım</title>
-    <meta name="description" content="Elazığ'da konforlu, güvenli ve lüks taksi hizmeti. Fatih Çiçek ile 7/24 havalimanı transfer, otogar ve şehir içi VIP ulaşım.">
+    <meta name="description" content="Elazığ'da 7/24 güvenli, klimalı ve geniş bagajlı taksi hizmeti. Elazığ-Taksi Fatih Çiçek ile havalimanı transfer, otogar, hastane ve şehir içi hızlı ulaşım.">
     <link rel="canonical" href="https://www.taksi-elazig.com/">
     <meta name="theme-color" content="#000000">
+    <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="Elazığ Taksi">
@@ -21,7 +22,7 @@
     <meta property="og:locale" content="tr_TR">
     <meta property="og:url" content="https://www.taksi-elazig.com/">
     <meta property="og:title" content="Elazığ-Taksi Fatih Çiçek | 7/24 VIP Ulaşım">
-    <meta property="og:description" content="Elazığ'da konforlu, güvenli ve lüks taksi hizmeti. Fatih Çiçek ile 7/24 havalimanı transfer, otogar ve şehir içi VIP ulaşım.">
+    <meta property="og:description" content="Elazığ'da 7/24 güvenli ve konforlu taksi hizmeti. Elazığ-Taksi Fatih Çiçek ile havalimanı transfer, otogar, hastane ve şehir içi hızlı ulaşım.">
 
     <script type="application/ld+json">
     {
@@ -37,6 +38,7 @@
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Elazığ",
+        "addressRegion": "Elazığ",
         "addressCountry": "TR"
       },
       "openingHoursSpecification": {
@@ -65,8 +67,14 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Hakkımızda",
-          "item": "https://www.taksi-elazig.com/#hakkimizda"
+          "name": "Transfer Noktaları",
+          "item": "https://www.taksi-elazig.com/#transfer"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Hizmet Bölgeleri",
+          "item": "https://www.taksi-elazig.com/#bolgeler"
         }
       ]
     }
@@ -91,7 +99,7 @@
         }
 
         body, html {
-            margin: 0; padding: 0; width: 100%; 
+            margin: 0; padding: 0; width: 100%;
             font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             background-color: #000; color: var(--text-white); scroll-behavior: smooth;
             overflow-x: hidden;
@@ -107,6 +115,12 @@
             -moz-user-select: none;
             -ms-user-select: none;
             user-select: none;
+        }
+        .number-text, footer {
+            -webkit-user-select: text;
+            -moz-user-select: text;
+            -ms-user-select: text;
+            user-select: text;
         }
         img { -webkit-user-drag: none; user-drag: none; pointer-events: none; }
         .my-btn, .sticky-call, a, .copy-number-wrapper, .pwa-banner, .pwa-install-btn, .pwa-close-btn, .ios-pwa-overlay, .ios-pwa-close-btn { pointer-events: auto; }
@@ -141,7 +155,7 @@
         .logo { display: flex; align-items: center; gap: 10px; flex-shrink: 1; }
         .site-logo { height: 68px; width: auto; object-fit: contain; filter: drop-shadow(0 2px 8px rgba(0,0,0,0.75)); }
         .logo-text-desktop { font-weight: 700; font-size: 1.6rem; letter-spacing: -0.5px; display: block; text-shadow: 0 2px 10px rgba(0,0,0,0.85); }
-        .logo-text-desktop span { 
+        .logo-text-desktop span {
             color: var(--taxi-yellow); font-weight: 900; text-transform: uppercase;
             background: linear-gradient(to right, #ffca08, #fff, #ffca08);
             background-size: 200% auto; -webkit-background-clip: text;
@@ -166,8 +180,9 @@
         }
 
         .hero {
-            position: relative; width: 100%; height: 95vh; background-color: #111; 
+            position: relative; width: 100%; min-height: 95vh; background-color: #111;
             display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; overflow: hidden;
+            box-sizing: border-box; padding: 90px 16px 110px;
         }
         .hero-video-bg {
             position: absolute; top: 0; left: 0; width: 100%; height: 100%;
@@ -175,10 +190,10 @@
         }
         .hero-overlay {
             position: absolute; top: 0; left: 0; width: 100%; height: 100%;
-            background: linear-gradient(rgba(0,0,0,0.15), rgba(0,0,0,0.20)); z-index: 1; pointer-events: none;
+            background: linear-gradient(rgba(0,0,0,0.22), rgba(0,0,0,0.35)); z-index: 1; pointer-events: none;
         }
         .hero-main-content { display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%; z-index: 10; }
-        .text-wrapper { position: relative; width: 100%; height: 80px; display: flex; justify-content: center; align-items: center; }
+        .text-wrapper { position: relative; width: 100%; height: 76px; display: flex; justify-content: center; align-items: center; }
         .anim-text {
             position: absolute; font-size: 38px; font-weight: 900; color: #fff;
             text-shadow: 0 4px 15px rgba(0,0,0,0.9), 0 2px 5px rgba(0,0,0,0.8);
@@ -186,27 +201,28 @@
         }
         .anim-text.active { opacity: 1; }
 
-        .btn-container { display: flex; justify-content: center; gap: 20px; z-index: 100; margin: 30px 0; position: relative; width: 100%; }
+        .btn-container { display: flex; justify-content: center; gap: 20px; z-index: 100; margin: 26px 0; position: relative; width: 100%; box-sizing: border-box; }
         .my-btn {
             display: flex; flex-direction: column; align-items: center; justify-content: center;
-            width: 210px; height: 90px; color: white; font-weight: bold; text-decoration: none;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.9); transition: 0.3s ease; font-size: 18px;
+            width: 225px; height: 86px; color: white; font-weight: 900; text-decoration: none;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.85); transition: transform 0.2s ease; font-size: 18px; line-height: 1.25;
         }
+        .my-btn:active { transform: scale(0.97); }
         .btn-call { background: linear-gradient(to bottom, #FF8008, #FFA500); border-radius: 45px 15px 15px 45px; color: #000; }
         .btn-wp { background: linear-gradient(to bottom, #25d366, #128C7E); border-radius: 15px 45px 45px 15px; }
 
         .copy-number-wrapper {
             position: relative; display: flex; align-items: center; justify-content: center; gap: 15px;
-            background: rgba(0, 0, 0, 0.5); border: 2px solid var(--taxi-yellow);
+            background: rgba(0, 0, 0, 0.55); border: 2px solid var(--taxi-yellow);
             border-radius: 40px; padding: 12px 30px; cursor: pointer; z-index: 100;
             backdrop-filter: var(--gb-blur); -webkit-backdrop-filter: var(--gb-blur);
             transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.5); margin-top: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5); margin-top: 8px;
         }
         .copy-number-wrapper:active { transform: scale(0.95); background: rgba(255, 202, 8, 0.2); box-shadow: 0 2px 8px rgba(0,0,0,0.8); }
         .copy-icon { font-size: 28px; }
         .number-text { font-size: 32px; font-weight: 900; color: var(--text-white); letter-spacing: 2px; }
-        
+
         .copy-feedback {
             position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
             background: #00ff88; color: #000; font-weight: 900; padding: 10px 20px;
@@ -218,20 +234,20 @@
 
         .copy-instruction {
             display: flex; flex-direction: column; align-items: center; justify-content: center;
-            color: var(--taxi-yellow); font-weight: 900; font-size: 16px; margin-top: 15px;
+            color: var(--taxi-yellow); font-weight: 900; font-size: 15px; margin-top: 12px;
             text-shadow: 0 2px 5px rgba(0,0,0,0.9); z-index: 100;
             animation: bounce 1.5s infinite ease-in-out; pointer-events: none;
         }
         .copy-instruction .arrow-up {
-            width: 32px; height: 32px; margin-bottom: 5px; stroke: var(--taxi-yellow); filter: drop-shadow(0 2px 4px rgba(0,0,0,0.8));
+            width: 30px; height: 30px; margin-bottom: 4px; stroke: var(--taxi-yellow); filter: drop-shadow(0 2px 4px rgba(0,0,0,0.8));
         }
-        @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+        @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
 
         .sticky-call {
             position: fixed; bottom: 25px; right: 25px; width: 55px; height: 55px;
             background: #ffca08; border-radius: 50%; display: flex; align-items: center;
             justify-content: center; font-size: 26px; text-decoration: none;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.3); z-index: 9999; animation: pulse-button 2s infinite;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.45); z-index: 9999; animation: pulse-button 2s infinite;
         }
         @keyframes pulse-button {
             0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 202, 8, 0.7); }
@@ -242,7 +258,7 @@
         /* PWA BİLDİRİM BARI (ALT KISIM) */
         .pwa-banner {
             position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%);
-            width: calc(100% - 96px); max-width: 540px; background: rgba(15, 15, 15, 0.96);
+            width: calc(100% - 110px); max-width: 540px; background: rgba(15, 15, 15, 0.96);
             border: 2px solid var(--taxi-yellow); border-radius: 22px; padding: 14px 16px;
             display: flex; align-items: center; gap: 14px;
             box-shadow: 0 12px 34px rgba(0, 0, 0, 0.9), 0 0 20px rgba(255, 202, 8, 0.25);
@@ -251,24 +267,24 @@
         .pwa-banner.hidden { opacity: 0; pointer-events: none; transform: translate(-50%, 20px); }
         .pwa-icon-box {
             grid-area: icon;
-            width: 50px; height: 50px; background: var(--taxi-yellow); border-radius: 14px;
+            width: 48px; height: 48px; background: var(--taxi-yellow); border-radius: 13px;
             display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 0 14px rgba(255, 202, 8, 0.45);
         }
-        .pwa-icon-inner { width: 30px; height: 34px; background: #ffffff; border-radius: 8px; display: flex; align-items: center; justify-content: center; }
-        .pwa-icon-inner svg { width: 19px; height: 19px; stroke: #f59e0b; stroke-width: 3; }
+        .pwa-icon-inner { width: 28px; height: 32px; background: #ffffff; border-radius: 7px; display: flex; align-items: center; justify-content: center; }
+        .pwa-icon-inner svg { width: 18px; height: 18px; stroke: #f59e0b; stroke-width: 3; }
         .pwa-content { grid-area: content; flex: 1; min-width: 0; text-align: left; }
-        .pwa-title { font-size: 16px; font-weight: 900; color: #ffffff; margin: 0 0 3px 0; line-height: 1.2; }
-        .pwa-desc { font-size: 12.5px; font-weight: 600; color: #d1d5db; margin: 0; line-height: 1.35; }
+        .pwa-title { font-size: 15.5px; font-weight: 900; color: #ffffff; margin: 0 0 3px 0; line-height: 1.2; }
+        .pwa-desc { font-size: 12.5px; font-weight: 600; color: #e5e7eb; margin: 0; line-height: 1.35; }
         .pwa-install-btn {
             grid-area: btn;
             background: linear-gradient(135deg, var(--taxi-yellow), var(--taxi-orange)); color: #000000;
-            border: none; border-radius: 14px; padding: 12px 18px; font-size: 13px; font-weight: 900;
+            border: none; border-radius: 13px; padding: 11px 18px; font-size: 13px; font-weight: 900;
             cursor: pointer; white-space: nowrap; flex-shrink: 0; box-shadow: 0 4px 14px rgba(255, 202, 8, 0.4);
             letter-spacing: 0.3px;
         }
         .pwa-close-btn {
             grid-area: close;
-            background: rgba(255, 255, 255, 0.08); color: #d1d5db; border: 1px solid rgba(255, 255, 255, 0.16);
+            background: rgba(255, 255, 255, 0.1); color: #e5e7eb; border: 1px solid rgba(255, 255, 255, 0.18);
             width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
             font-size: 13px; font-weight: bold; cursor: pointer; flex-shrink: 0; padding: 0; line-height: 1;
         }
@@ -286,7 +302,7 @@
             border-radius: 24px; padding: 24px 20px; width: 100%; max-width: 395px;
             text-align: center; box-shadow: 0 25px 60px rgba(0,0,0,0.7); position: relative;
         }
-        .ios-pwa-card h4 { font-size: 18px; font-weight: 900; color: #FFC107; margin-bottom: 8px; }
+        .ios-pwa-card h4 { font-size: 18px; font-weight: 900; color: #FFC107; margin: 0 0 8px 0; }
         .ios-pwa-card p { font-size: 12.5px; font-weight: 600; color: #E2E8F0; line-height: 1.5; margin-bottom: 14px; }
         .ios-step-box {
             background: rgba(255, 255, 255, 0.07); border: 1px solid rgba(255, 193, 7, 0.35);
@@ -306,58 +322,94 @@
             cursor: pointer; text-transform: uppercase;
         }
 
-        .about-wrap { position: relative; padding: 100px 5%; display: flex; justify-content: center; align-items: center; overflow: hidden; background-color: #111; }
+        .about-wrap { position: relative; padding: 90px 5%; display: flex; justify-content: center; align-items: center; overflow: hidden; background-color: #111; }
         .about-video-bg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; transition: opacity 0.5s ease; opacity: 0; }
         .about-video-bg.loaded { opacity: 1; }
-        .about-overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.45)); z-index: 1; pointer-events: none; }
+        .about-overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(rgba(0,0,0,0.40), rgba(0,0,0,0.55)); z-index: 1; pointer-events: none; }
         .about-box {
-            position: relative; z-index: 2; background: rgba(0, 0, 0, 0.25);
+            position: relative; z-index: 2; background: rgba(0, 0, 0, 0.35);
             backdrop-filter: var(--gb-blur); -webkit-backdrop-filter: var(--gb-blur);
-            padding: 60px 40px; border-radius: 40px; width: 100%; max-width: 1100px; 
+            padding: 55px 40px; border-radius: 36px; width: 100%; max-width: 1100px;
             margin: 0 auto; border: 1px solid var(--glass-border); box-shadow: 0 40px 80px rgba(0,0,0,0.6); box-sizing: border-box;
         }
-        .about-title { color: var(--taxi-yellow); text-align: center; font-size: 2.8rem; font-weight: 900; margin-bottom: 30px; }
-        .about-text { font-size: 1.2rem; line-height: 1.8; color: #f0f0f0; text-align: center; margin-bottom: 40px; text-shadow: 0 2px 4px rgba(0,0,0,0.5); }
+        .about-title { color: var(--taxi-yellow); text-align: center; font-size: 2.6rem; font-weight: 900; margin: 0 0 24px 0; }
+        .about-text { font-size: 1.15rem; line-height: 1.8; color: #f0f0f0; text-align: center; margin-bottom: 36px; text-shadow: 0 2px 4px rgba(0,0,0,0.5); }
         .why-us-card {
-            background: rgba(255, 202, 8, 0.12); padding: 35px; border-radius: 25px; 
-            border-left: 5px solid var(--taxi-yellow); text-align: left; margin-bottom: 50px;
+            background: rgba(255, 202, 8, 0.12); padding: 30px; border-radius: 22px;
+            border-left: 5px solid var(--taxi-yellow); text-align: left; margin-bottom: 36px;
         }
-        .why-us-card h3 { color: var(--taxi-yellow); margin-top: 0; font-size: 1.5rem; margin-bottom: 15px; }
+        .why-us-card h3 { color: var(--taxi-yellow); margin: 0 0 14px 0; font-size: 1.4rem; }
         .why-us-list { list-style: none; padding: 0; margin: 0; }
-        .why-us-list li { margin-bottom: 12px; font-size: 1.1rem; display: flex; align-items: center; gap: 10px; }
-        .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; }
+        .why-us-list li { margin-bottom: 12px; font-size: 1.05rem; display: flex; align-items: flex-start; gap: 10px; line-height: 1.5; }
+        .why-us-list li:last-child { margin-bottom: 0; }
+
+        .service-section {
+            margin-bottom: 36px; padding: 28px; border-radius: 22px;
+            background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12);
+            text-align: left;
+        }
+        .service-section h3 {
+            color: var(--taxi-yellow); margin: 0 0 12px 0; font-size: 1.35rem; font-weight: 900;
+        }
+        .service-section p {
+            color: #e5e7eb; font-size: 1rem; line-height: 1.65; margin: 0 0 16px 0;
+        }
+        .region-tags {
+            display: flex; flex-wrap: wrap; gap: 10px;
+        }
+        .region-tag {
+            background: rgba(255, 202, 8, 0.14); border: 1px solid rgba(255, 202, 8, 0.4);
+            color: #fff; font-size: 0.9rem; font-weight: 700; padding: 7px 14px; border-radius: 999px;
+        }
+
+        .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 28px; }
         .f-item { display: flex; flex-direction: column; align-items: center; text-align: center; }
         .icon {
-            width: 75px; height: 75px; background: var(--taxi-yellow); border-radius: 50%;
-            display: flex; justify-content: center; align-items: center; font-size: 35px;
-            margin-bottom: 15px; border: 3px solid white; box-shadow: 0 0 20px rgba(255, 202, 8, 0.4);
+            width: 72px; height: 72px; background: var(--taxi-yellow); border-radius: 50%;
+            display: flex; justify-content: center; align-items: center; font-size: 32px;
+            margin-bottom: 14px; border: 3px solid white; box-shadow: 0 0 20px rgba(255, 202, 8, 0.4);
         }
         .f-title { font-weight: 800; font-size: 16px; color: var(--taxi-yellow); text-transform: uppercase; margin-bottom: 5px; }
         .f-desc { font-size: 13px; color: #ccc; }
 
-        footer { background: rgba(0, 0, 0, 0.85); padding: 50px 10%; text-align: center; border-top: 1px solid rgba(255,255,255,0.1); }
+        footer {
+            background: #080808; padding: 48px 8% 110px; text-align: center;
+            border-top: 1px solid rgba(255,255,255,0.12);
+        }
+        .footer-info {
+            max-width: 900px; margin: 0 auto 24px; display: flex; flex-wrap: wrap;
+            justify-content: center; gap: 12px 26px; font-size: 14.5px; color: #e5e7eb;
+        }
+        .footer-info a { color: var(--taxi-yellow); text-decoration: none; font-weight: 700; }
+        .footer-legal {
+            font-size: 13.5px; color: #b8b8b8; max-width: 900px; margin: 0 auto; line-height: 1.75;
+        }
+        .footer-copy {
+            margin-top: 28px; color: var(--taxi-yellow); font-weight: bold; font-size: 14px; letter-spacing: 0.5px;
+        }
 
         @media (max-width: 768px) {
-            .site-logo { height: 53px; }
+            .site-logo { height: 50px; }
             .logo-text-desktop { display: none; }
-            .logo-text-mobile { 
-                display: flex; align-items: center; gap: 10px; text-align: left;
+            .logo-text-mobile {
+                display: flex; align-items: center; gap: 8px; text-align: left;
                 line-height: 1.15; letter-spacing: -0.3px; text-shadow: 0 2px 8px rgba(0,0,0,0.9);
             }
-            .logo-col-yellow { color: var(--taxi-yellow); font-weight: 900; font-size: 1.15rem; }
-            .logo-col-white { color: #fff; font-weight: 700; font-size: 0.95rem; }
-            .status-active { font-size: 0.65rem; padding: 6px 12px; }
-            .hero { height: 94vh; }
-            .hero-main-content { transform: translateY(-3vh); } 
+            .logo-col-yellow { color: var(--taxi-yellow); font-weight: 900; font-size: 1.1rem; }
+            .logo-col-white { color: #fff; font-weight: 700; font-size: 0.92rem; }
+            .status-active { font-size: 0.65rem; padding: 6px 11px; }
+
+            .hero { min-height: 94vh; padding: 84px 16px 135px; }
+            .text-wrapper { height: 56px; }
             .anim-text { font-size: 24px; }
-            .btn-container { flex-direction: column; align-items: center; gap: 12px; margin: 15px 0; }
-            .my-btn { width: 82%; max-width: 280px; height: 74px; font-size: 17px; }
+            .btn-container { flex-direction: column; align-items: center; gap: 12px; margin: 14px 0; padding: 0 12px; }
+            .my-btn { width: 100%; max-width: 300px; height: 68px; font-size: 17px; border-radius: 22px; }
             .sticky-call { width: 46px; height: 46px; font-size: 20px; bottom: 14px; right: 12px; }
-            .copy-number-wrapper { padding: 8px 20px; gap: 10px; border-radius: 30px; margin-top: 5px; }
+            .copy-number-wrapper { padding: 9px 22px; gap: 10px; border-radius: 30px; margin-top: 6px; }
             .copy-icon { font-size: 20px; }
-            .number-text { font-size: 22px; }
-            .copy-instruction { font-size: 14px; margin-top: 10px; }
-            .copy-instruction .arrow-up { width: 26px; height: 26px; margin-bottom: 2px; }
+            .number-text { font-size: 22px; letter-spacing: 1px; }
+            .copy-instruction { font-size: 13.5px; margin-top: 8px; }
+            .copy-instruction .arrow-up { width: 24px; height: 24px; margin-bottom: 2px; }
 
             .pwa-banner {
                 left: 12px;
@@ -379,7 +431,7 @@
             }
             .pwa-banner.hidden { transform: translateY(20px); }
             .pwa-icon-box { width: 42px; height: 42px; border-radius: 11px; }
-            .pwa-icon-inner { width: 25px; height: 28px; border-radius: 6px; }
+            .pwa-icon-inner { width: 24px; height: 28px; border-radius: 6px; }
             .pwa-icon-inner svg { width: 16px; height: 16px; }
             .pwa-title { font-size: 14.5px; margin: 0 0 2px 0; white-space: nowrap; }
             .pwa-desc { font-size: 11.5px; line-height: 1.35; color: #e5e7eb; }
@@ -392,28 +444,31 @@
                 text-align: center;
             }
 
-            .about-wrap { padding: 40px 0; } 
-            .about-box { 
-                width: 85%; margin: 0 auto; padding: 30px 15px; border-radius: 25px; 
-                background: rgba(0, 0, 0, 0.75); backdrop-filter: none; -webkit-backdrop-filter: none;
-            } 
-            .about-title { font-size: 1.8rem; margin-bottom: 20px; }
-            .about-text { font-size: 1rem; margin-bottom: 25px; }
-            .why-us-card { 
-                padding: 15px; background: rgba(0, 0, 0, 0.4);
-                backdrop-filter: none; -webkit-backdrop-filter: none; border-left: 3px solid var(--taxi-yellow); margin-bottom: 30px;
+            .about-wrap { padding: 36px 0; }
+            .about-box {
+                width: 90%; margin: 0 auto; padding: 28px 16px; border-radius: 24px;
+                background: rgba(0, 0, 0, 0.78); backdrop-filter: none; -webkit-backdrop-filter: none;
             }
-            .why-us-card h3 { font-size: 1.3rem; }
-            .why-us-list li { font-size: 0.95rem; }
-            .features-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+            .about-title { font-size: 1.75rem; margin-bottom: 16px; }
+            .about-text { font-size: 0.98rem; margin-bottom: 22px; }
+            .why-us-card, .service-section {
+                padding: 16px; background: rgba(0, 0, 0, 0.45);
+                backdrop-filter: none; -webkit-backdrop-filter: none; margin-bottom: 22px;
+            }
+            .why-us-card { border-left: 3px solid var(--taxi-yellow); }
+            .why-us-card h3, .service-section h3 { font-size: 1.2rem; }
+            .why-us-list li, .service-section p { font-size: 0.92rem; }
+            .region-tag { font-size: 0.8rem; padding: 6px 11px; }
+            .features-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
             .icon { width: 50px; height: 50px; font-size: 22px; margin-bottom: 10px; }
             .f-title { font-size: 12px; }
+            footer { padding: 36px 6% 140px; }
         }
     </style>
 </head>
 <body>
 
-    <h1 class="sr-only">Elazığ Taksi - Fatih Çiçek | 7/24 VIP Ulaşım, Havalimanı Transfer, Otogar Servisi</h1>
+    <h1 class="sr-only">Elazığ Taksi - Fatih Çiçek | 7/24 Nöbetçi Taksi, Elazığ Havalimanı Transfer, Otogar ve Hastane Ulaşımı</h1>
 
     <div class="neon-bar"></div>
 
@@ -437,17 +492,17 @@
                 <source src="ana-sayfa-1.mp4" type="video/mp4">
             </video>
             <div class="hero-overlay"></div>
-            
+
             <div class="hero-main-content">
                 <div class="text-wrapper">
                     <div class="anim-text g1 active">Elazığ <span style="color:#FFD700">VIP</span> Taksi ✨</div>
-                    <div class="anim-text g1">Konforlu ve Güvenli ✨</div>
-                    <div class="anim-text g1">7/24 <span style="color:#00ff88">Lüks</span> Ulaşım 🛡️</div>
+                    <div class="anim-text g1">7/24 Nöbetçi Hızlı Taksi 🚕</div>
+                    <div class="anim-text g1">Konforlu ve <span style="color:#00ff88">Güvenli</span> Ulaşım 🛡️</div>
                 </div>
 
                 <div class="btn-container" id="konum">
-                    <a href="tel:+905457602304" class="my-btn btn-call" aria-label="Hemen Taksi Çağır">📞 HEMEN ARA <small style="display:block; font-size:12px;">Tıkla ve Çağır</small></a>
-                    <a href="https://wa.me/905457602304" target="_blank" rel="noopener noreferrer" class="my-btn btn-wp" aria-label="WhatsApp Üzerinden Konum Gönder">💬 WHATSAPP <small style="display:block; font-size:12px;">Konum Gönder</small></a>
+                    <a href="tel:+905457602304" class="my-btn btn-call" aria-label="Hemen Taksi Çağır">📞 HEMEN ARA <small style="display:block; font-size:12px; font-weight:700;">Tıkla ve Hemen Çağır</small></a>
+                    <a href="https://wa.me/905457602304" target="_blank" rel="noopener noreferrer" class="my-btn btn-wp" aria-label="WhatsApp Üzerinden Konum Gönder">💬 WHATSAPP <small style="display:block; font-size:12px; font-weight:700;">Konum Gönder</small></a>
                 </div>
 
                 <div class="copy-number-wrapper" onclick="copyNumber();" aria-label="Telefon Numarasını Kopyala">
@@ -468,7 +523,7 @@
         <a href="tel:+905457602304" class="sticky-call" aria-label="Hızlı Arama Butonu">📞</a>
 
         <!-- ANA EKRANA EKLE BAR (PWA) -->
-        <aside id="pwaBanner" class="pwa-banner hidden" aria-label="Uygulama Yükleme Bildirimi">
+        <aside id="pwaBanner" class="pwa-banner hidden" aria-label="Ana Ekrana Ekle Bildirimi">
             <div class="pwa-icon-box" aria-hidden="true">
                 <div class="pwa-icon-inner">
                     <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
@@ -487,16 +542,16 @@
         <!-- SADECE İOS (İPHONE) İÇİN BİLGİLENDİRME MODALI -->
         <div id="iosPwaModal" class="ios-pwa-overlay" onclick="if(event.target===this) closeIosPwaModal()" role="dialog" aria-modal="true">
             <div class="ios-pwa-card">
-                <h4 id="iosPwaTitle"> iPhone Ana Ekranına Ekle</h4>
-                <p>Apple güvenlik kuralları gereği iPhone cihazlarda kısayolu ana ekranınıza eklemek için şu 2 adımı izleyin:</p>
+                <h4 id="iosPwaTitle">iPhone Ana Ekranına Ekle</h4>
+                <p>iPhone cihazınızda kısayol oluşturmak için şu 2 adımı izleyin:</p>
                 <div class="ios-step-box">
                     <div class="ios-step-item">
                         <div class="ios-step-badge">1</div>
-                        <div>Safari ekranının altındaki <strong>Paylaş (Yukarı Ok 📤)</strong> simgesine dokunun.</div>
+                        <div>Safari ekranının altındaki <strong>Paylaş (Yukarı Ok)</strong> simgesine dokunun.</div>
                     </div>
                     <div class="ios-step-item">
                         <div class="ios-step-badge">2</div>
-                        <div>Açılan menüyü kaydırıp <strong>"Ana Ekrana Ekle (➕)"</strong> seçeneğine basın ve sağ üstten <strong>"Ekle"</strong> deyin.</div>
+                        <div>Açılan menüden <strong>"Ana Ekrana Ekle"</strong> seçeneğine basıp sağ üstten <strong>"Ekle"</strong> deyin.</div>
                     </div>
                 </div>
                 <button type="button" class="ios-pwa-close-btn" onclick="closeIosPwaModal()">ANLADIM, KAPAT</button>
@@ -510,44 +565,67 @@
                 <source src="gece.mp4" type="video/mp4">
             </video>
             <div class="about-overlay"></div>
-            
+
             <div class="about-box">
                 <h2 class="about-title">Hakkımızda</h2>
-                
+
                 <div class="about-text">
-                    Elazığ-Taksi Fatih Çiçek olarak, lüks ve güveni bir araya getiriyoruz. 
-                    Her yolculuğu sadece bir ulaşım değil, özel bir deneyim haline dönüştürüyoruz.
+                    Elazığ-Taksi Fatih Çiçek olarak, Elazığ genelinde 7/24 güvenli, temiz ve hızlı ticari taksi hizmeti sunuyoruz. Taksimetre ile şeffaf ücretlendirme, geniş bagajlı klimalı araçlar ve nakit ya da kartla ödeme kolaylığıyla her saat yanınızdayız.
                 </div>
 
                 <div class="why-us-card">
                     <h3>Neden Bizi Seçmelisiniz?</h3>
                     <ul class="why-us-list">
-                        <li><span aria-hidden="true">🚀</span> <b>Anında Yanınızda:</b> Elazığ'ın en hızlı VIP ağı.</li>
-                        <li><span aria-hidden="true">🧼</span> <b>Hijyen Garantisi:</b> Her yolculuk sonrası dezenfekte edilen araçlar.</li>
-                        <li><span aria-hidden="true">💎</span> <b>Kişiye Özel:</b> Sadece ulaşım değil, kalite sağlıyoruz.</li>
+                        <li><span aria-hidden="true">🚀</span> <span><b>Anında Yönlendirme:</b> WhatsApp konum veya telefon ile bulunduğunuz noktaya hızlı araç çıkışı.</span></li>
+                        <li><span aria-hidden="true">🧼</span> <span><b>Hijyen ve Konfor:</b> Düzenli bakımlı, temiz, klimalı ve geniş bagajlı ticari araçlar.</span></li>
+                        <li><span aria-hidden="true">💳</span> <span><b>Şeffaf Tarife:</b> Resmi taksimetre tarifesi ile nakit ve kartla ödeme imkanı.</span></li>
                     </ul>
+                </div>
+
+                <div class="service-section" id="transfer">
+                    <h3>Havalimanı, Otogar ve Hastane Transferi</h3>
+                    <p>Elazığ Havalimanı, Elazığ Otogar, Tren Garı, Fethi Sekin Şehir Hastanesi, Fırat Üniversitesi Hastanesi, şehir içi oteller ve AVM noktalarına 7/24 bekletmeden hızlı ulaşım sağlıyoruz.</p>
+                </div>
+
+                <div class="service-section" id="bolgeler">
+                    <h3>Elazığ Hizmet Bölgelerimiz</h3>
+                    <p>Elazığ merkez ve tüm mahallelerde gündüz ve gece nöbetçi taksi hizmeti:</p>
+                    <div class="region-tags">
+                        <span class="region-tag">Elazığ Merkez</span>
+                        <span class="region-tag">Çaydaçıra</span>
+                        <span class="region-tag">Sürsürü</span>
+                        <span class="region-tag">Abdullahpaşa</span>
+                        <span class="region-tag">Doğukent</span>
+                        <span class="region-tag">Ataşehir</span>
+                        <span class="region-tag">Ulukent</span>
+                        <span class="region-tag">Hilalkent</span>
+                        <span class="region-tag">Yemişlik TOKİ</span>
+                        <span class="region-tag">Yazıkonak</span>
+                        <span class="region-tag">Harput</span>
+                        <span class="region-tag">Elazığ Havalimanı</span>
+                    </div>
                 </div>
 
                 <div class="features-grid">
                     <div class="f-item">
                         <div class="icon" aria-hidden="true">🚕</div>
-                        <div class="f-title">7/24 HİZMET</div>
-                        <div class="f-desc">Zaman fark etmeksizin yanınızdayız.</div>
+                        <div class="f-title">7/24 NÖBETÇİ</div>
+                        <div class="f-desc">Gece gündüz kesintisiz hizmet.</div>
                     </div>
                     <div class="f-item">
                         <div class="icon" aria-hidden="true">💰</div>
-                        <div class="f-title">NET FİYAT</div>
-                        <div class="f-desc">Sürprizsiz, şeffaf tarife.</div>
+                        <div class="f-title">ŞEFFAF TARİFE</div>
+                        <div class="f-desc">Taksimetre ve kartla ödeme.</div>
                     </div>
                     <div class="f-item">
                         <div class="icon" aria-hidden="true">✨</div>
-                        <div class="f-title">LÜKS ARAÇLAR</div>
-                        <div class="f-desc">Modeli yüksek, tam konfor.</div>
+                        <div class="f-title">GENİŞ BAGAJ</div>
+                        <div class="f-desc">Klimalı, konforlu aile aracı.</div>
                     </div>
                     <div class="f-item">
                         <div class="icon" aria-hidden="true">⏱️</div>
-                        <div class="f-title">TAM VAKTİNDE</div>
-                        <div class="f-desc">Gecikme olmadan kapınızdayız.</div>
+                        <div class="f-title">HIZLI ULAŞIM</div>
+                        <div class="f-desc">Konumunuza vakit kaybetmeden.</div>
                     </div>
                 </div>
             </div>
@@ -556,31 +634,70 @@
 
     <div class="neon-bar"></div>
 
-    <footer>
-        <div style="font-size:15px; color:#bbb; max-width:900px; margin:0 auto; line-height:1.8;">
-            <b>Gizlilik & KVKK:</b> taksi-elazig.com olarak paylaştığınız telefon numaraları sadece ulaşım hizmeti için kullanılır. Bilgileriniz KVKK kapsamında korunmaktadır.
+    <footer id="iletisim">
+        <div class="footer-info">
+            <span><b>İşletme:</b> Elazığ-Taksi Fatih Çiçek</span>
+            <span><b>Hizmet Bölgesi:</b> Elazığ Merkez ve Tüm İlçeler</span>
+            <span><b>Telefon:</b> <a href="tel:+905457602304">0545 760 23 04</a></span>
+            <span><b>Web:</b> taksi-elazig.com</span>
         </div>
-        <div style="margin-top:40px; color:var(--taxi-yellow); font-weight:bold; font-size: 14px; letter-spacing:1px;">© 2026 Fatih Çiçek - Elazığ'ın VIP Hattı</div>
+        <div class="footer-legal">
+            <b>Gizlilik Politikası & KVKK Aydınlatma Metni:</b> taksi-elazig.com üzerinden paylaştığınız telefon numarası ve konum bilgileri yalnızca talep ettiğiniz ticari taksi ulaşım hizmetini sunmak amacıyla kullanılır; üçüncü kişilerle paylaşılmaz ve 6698 sayılı KVKK kapsamında korunur.
+        </div>
+        <div class="footer-copy">© 2026 Elazığ-Taksi Fatih Çiçek — 7/24 Elazığ Taksi Hizmeti</div>
     </footer>
 
     <script>
         document.addEventListener("DOMContentLoaded", function() {
-            
+
             function loop(s, t) {
                 const el = document.querySelectorAll(s); let i = 0;
-                if(el.length > 0) {
-                    setInterval(() => { 
-                        el[i].classList.remove('active'); 
-                        i = (i + 1) % el.length; 
-                        el[i].classList.add('active'); 
+                if (el.length > 0) {
+                    setInterval(() => {
+                        el[i].classList.remove('active');
+                        i = (i + 1) % el.length;
+                        el[i].classList.add('active');
                     }, t);
                 }
             }
-            
+
             requestAnimationFrame(() => {
                 setTimeout(() => {
-                    loop('.g1', 2500); 
-                }, 5000);
+                    loop('.g1', 2500);
+                }, 4000);
+            });
+
+            /* =====================================================================
+               GOOGLE ADS ETKİNLİK & DÖNÜŞÜM TAKİBİ (YALNIZCA AW-18618628125)
+               Not: Hesap açılınca Telefon/WhatsApp send_to etiket kodlarını aşağıya ekleyebilirsin.
+               ===================================================================== */
+            const CONVERSION_CALL_SEND_TO = "";      // Örnek: "AW-18618628125/XXXXXXXXXXXX"
+            const CONVERSION_WHATSAPP_SEND_TO = "";  // Örnek: "AW-18618628125/YYYYYYYYYYYY"
+
+            function trackContact(type) {
+                if (typeof gtag !== 'function') return;
+                if (type === 'call') {
+                    gtag('event', 'click_call', { 'event_category': 'contact', 'transport_type': 'beacon' });
+                    if (CONVERSION_CALL_SEND_TO) {
+                        gtag('event', 'conversion', { 'send_to': CONVERSION_CALL_SEND_TO, 'transport_type': 'beacon' });
+                    }
+                } else if (type === 'whatsapp') {
+                    gtag('event', 'click_whatsapp', { 'event_category': 'contact', 'transport_type': 'beacon' });
+                    if (CONVERSION_WHATSAPP_SEND_TO) {
+                        gtag('event', 'conversion', { 'send_to': CONVERSION_WHATSAPP_SEND_TO, 'transport_type': 'beacon' });
+                    }
+                }
+            }
+
+            document.addEventListener('click', function (e) {
+                const link = e.target.closest('a');
+                if (!link) return;
+                const href = (link.getAttribute('href') || '').toLowerCase();
+                if (href.indexOf('tel:') === 0) {
+                    trackContact('call');
+                } else if (href.indexOf('wa.me') !== -1 || href.indexOf('whatsapp.com') !== -1) {
+                    trackContact('whatsapp');
+                }
             });
 
             window.copyNumber = function() {
@@ -589,6 +706,9 @@
                     navigator.clipboard.writeText(rawNumber).then(showCopyFeedback).catch(fallbackCopy);
                 } else {
                     fallbackCopy();
+                }
+                if (typeof gtag === 'function') {
+                    gtag('event', 'copy_phone_number', { 'event_category': 'contact', 'transport_type': 'beacon' });
                 }
             };
 
@@ -613,12 +733,12 @@
             function showCopyFeedback() {
                 const feedback = document.getElementById('copyFeedback');
                 feedback.classList.remove('show');
-                void feedback.offsetWidth; 
+                void feedback.offsetWidth;
                 feedback.classList.add('show');
             }
 
             const heroVid = document.getElementById('hero-vid');
-            if(heroVid) {
+            if (heroVid) {
                 heroVid.playbackRate = 0.8;
             }
 
@@ -631,21 +751,21 @@
                             if (playPromise !== undefined) {
                                 playPromise.then(_ => {
                                     vid.classList.add('loaded');
-                                }).catch(e => { console.warn("Video otomatik oynatılamadı:", e); });
+                                }).catch(() => {});
                             }
                         }, 300);
-                        videoObserver.unobserve(vid); 
+                        videoObserver.unobserve(vid);
                     }
                 });
             }, { rootMargin: '200px 0px' });
 
             const geceVid = document.getElementById('gece-vid');
-            if(geceVid) {
+            if (geceVid) {
                 videoObserver.observe(geceVid);
             }
 
             /* =====================================================================
-               DOĞRUDAN UYGULAMA İNDİRME MANTIĞI (RENTECAR İLE BİREBİR)
+               ANA EKRANA EKLE (PWA) MANTIĞI
                ===================================================================== */
             let deferredPrompt = null;
             const pwaBanner = document.getElementById('pwaBanner');
@@ -669,7 +789,7 @@
             window.addEventListener('beforeinstallprompt', (e) => {
                 e.preventDefault();
                 deferredPrompt = e;
-                checkPwaBanner(); 
+                checkPwaBanner();
             });
 
             if (isIOS) {
@@ -690,7 +810,7 @@
                     deferredPrompt.prompt();
                     deferredPrompt.userChoice.then((choiceResult) => {
                         if (choiceResult.outcome === 'accepted') {
-                            if(pwaBanner) pwaBanner.classList.add('hidden');
+                            if (pwaBanner) pwaBanner.classList.add('hidden');
                         }
                         deferredPrompt = null;
                     });
@@ -698,8 +818,8 @@
             };
 
             window.closePwaBanner = function() {
-                if(pwaBanner) pwaBanner.classList.add('hidden');
-                try { sessionStorage.setItem('pwa_closed', '1'); } catch(e) {}
+                if (pwaBanner) pwaBanner.classList.add('hidden');
+                try { sessionStorage.setItem('pwa_closed', '1'); } catch (e) {}
             };
 
             window.closeIosPwaModal = function() {
@@ -712,7 +832,7 @@
 
             window.addEventListener('appinstalled', () => {
                 deferredPrompt = null;
-                if(pwaBanner) pwaBanner.classList.add('hidden');
+                if (pwaBanner) pwaBanner.classList.add('hidden');
             });
 
             if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
@@ -721,20 +841,6 @@
                 });
             }
         });
-
-        // Güvenlik Önlemleri
-        document.addEventListener('contextmenu', function (e) { e.preventDefault(); });
-        document.addEventListener('dragstart', function (e) { e.preventDefault(); });
-        document.addEventListener('keydown', function (e) {
-            const k = e.key ? e.key.toUpperCase() : '';
-            if (k === 'F12') { e.preventDefault(); }
-            if (e.ctrlKey && e.shiftKey && (k === 'I' || k === 'J' || k === 'C')) { e.preventDefault(); }
-            if (e.ctrlKey && (k === 'U' || k === 'S')) { e.preventDefault(); }
-        });
-
-        if (window.top !== window.self) {
-            window.top.location = window.self.location;
-        }
     </script>
 </body>
 </html>
