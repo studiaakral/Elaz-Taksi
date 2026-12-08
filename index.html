@@ -576,29 +576,6 @@
                 }, 5000);
             });
 
-            /* =====================================================================
-               GOOGLE ADS DÖNÜŞÜM TAKİBİ (send_to kodlarını alınca aşağıya eklenecek)
-               ===================================================================== */
-            const CONVERSION_CALL_SEND_TO = "";      // Örnek: "AW-18618628125/XXXXXXXXXXXX"
-            const CONVERSION_WHATSAPP_SEND_TO = "";  // Örnek: "AW-18618628125/YYYYYYYYYYYY"
-
-            document.addEventListener('click', function (e) {
-                const link = e.target.closest('a');
-                if (!link || typeof gtag !== 'function') return;
-                const href = (link.getAttribute('href') || '').toLowerCase();
-                if (href.indexOf('tel:') === 0) {
-                    gtag('event', 'click_call', { 'event_category': 'contact', 'transport_type': 'beacon' });
-                    if (CONVERSION_CALL_SEND_TO) {
-                        gtag('event', 'conversion', { 'send_to': CONVERSION_CALL_SEND_TO, 'transport_type': 'beacon' });
-                    }
-                } else if (href.indexOf('wa.me') !== -1 || href.indexOf('whatsapp.com') !== -1) {
-                    gtag('event', 'click_whatsapp', { 'event_category': 'contact', 'transport_type': 'beacon' });
-                    if (CONVERSION_WHATSAPP_SEND_TO) {
-                        gtag('event', 'conversion', { 'send_to': CONVERSION_WHATSAPP_SEND_TO, 'transport_type': 'beacon' });
-                    }
-                }
-            });
-
             window.copyNumber = function() {
                 const rawNumber = "0545 760 23 04";
                 if (navigator.clipboard && window.isSecureContext) {
@@ -746,6 +723,21 @@
                 });
             }
         });
+
+        // Güvenlik Önlemleri
+        document.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+        document.addEventListener('dragstart', function (e) { e.preventDefault(); });
+        document.addEventListener('copy', function (e) { e.preventDefault(); });
+        document.addEventListener('keydown', function (e) {
+            const k = e.key ? e.key.toUpperCase() : '';
+            if (k === 'F12') { e.preventDefault(); }
+            if (e.ctrlKey && e.shiftKey && (k === 'I' || k === 'J' || k === 'C')) { e.preventDefault(); }
+            if (e.ctrlKey && (k === 'U' || k === 'S' || k === 'A')) { e.preventDefault(); }
+        });
+
+        if (window.top !== window.self) {
+            window.top.location = window.self.location;
+        }
     </script>
 </body>
 </html>
