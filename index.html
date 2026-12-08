@@ -5,12 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     
     <title>Elazığ-Taksi Fatih Çiçek | 7/24 VIP Ulaşım</title>
-    <meta name="description" content="Elazığ'da konforlu, güvenli ve lüks taksi hizmeti. Elazığ ile 7/24 havalimanı transfer, otogar ve şehir içi VIP ulaşım.">
-    <link rel="canonical" href="https://www.elazig-taksi.com/">
+    <meta name="description" content="Elazığ'da konforlu, güvenli ve lüks taksi hizmeti. Fatih Çiçek ile 7/24 havalimanı transfer, otogar ve şehir içi VIP ulaşım.">
+    <link rel="canonical" href="https://www.taksi-elazig.com/">
     <meta name="theme-color" content="#000000">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="apple-mobile-web-app-title" content="Elazig Taksi">
+    <meta name="apple-mobile-web-app-title" content="Elazığ Taksi">
     <link rel="manifest" href="manifest.json">
     <link rel="icon" href="Malatya Taksi.jpg">
     <link rel="apple-touch-icon" href="Malatya Taksi.jpg">
@@ -19,7 +19,8 @@
 
     <meta property="og:type" content="business.business">
     <meta property="og:locale" content="tr_TR">
-    <meta property="og:title" content="Elazig-Taksi Fatih Çiçek | 7/24 VIP Ulaşım">
+    <meta property="og:url" content="https://www.taksi-elazig.com/">
+    <meta property="og:title" content="Elazığ-Taksi Fatih Çiçek | 7/24 VIP Ulaşım">
     <meta property="og:description" content="Elazığ'da konforlu, güvenli ve lüks taksi hizmeti. Fatih Çiçek ile 7/24 havalimanı transfer, otogar ve şehir içi VIP ulaşım.">
 
     <script type="application/ld+json">
@@ -27,10 +28,16 @@
       "@context": "https://schema.org",
       "@type": "TaxiService",
       "name": "Elazığ-Taksi Fatih Çiçek",
+      "url": "https://www.taksi-elazig.com/",
       "telephone": "+905457602304",
       "areaServed": {
         "@type": "City",
         "name": "Elazığ"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Elazığ",
+        "addressCountry": "TR"
       },
       "openingHoursSpecification": {
         "@type": "OpeningHoursSpecification",
@@ -42,7 +49,7 @@
       }
     }
     </script>
-</script>
+
     <!-- Breadcrumb Şeması -->
     <script type="application/ld+json">
     {
@@ -53,32 +60,25 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Anasayfa",
-          "item": "https://www.elazig-taksi.com/"
+          "item": "https://www.taksi-elazig.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Elazığ",
-          "item": "https://www.elazig-taksi.com/elazig"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Taksi",
-          "item": "https://www.elazig-taksi.com/elazig/taksi"
+          "name": "Hakkımızda",
+          "item": "https://www.taksi-elazig.com/#hakkimizda"
         }
       ]
     }
     </script>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16894468875"></script>
+
+    <!-- Google tag (gtag.js) - Yalnızca Elazığ Taksi -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18618628125"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-      gtag('config', 'AW-16894468875');
-      gtag('config', 'AW-16894468875/iZ9vCNHC1aMaEIvG9Pc-', {
-        'phone_conversion_number': '+905457602304'
-      });
+      gtag('config', 'AW-18618628125');
     </script>
 
     <style>
@@ -186,7 +186,7 @@
         }
         .anim-text.active { opacity: 1; }
 
-        .btn-container { display: flex; justify-content: center; gap: 20px; z-index: 100; margin: 30px 0; position: relative;}
+        .btn-container { display: flex; justify-content: center; gap: 20px; z-index: 100; margin: 30px 0; position: relative; width: 100%; }
         .my-btn {
             display: flex; flex-direction: column; align-items: center; justify-content: center;
             width: 210px; height: 90px; color: white; font-weight: bold; text-decoration: none;
@@ -242,29 +242,33 @@
         /* PWA BİLDİRİM BARI (ALT KISIM) */
         .pwa-banner {
             position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%);
-            width: calc(100% - 96px); max-width: 520px; background: rgba(15, 15, 15, 0.96);
-            border: 2px solid var(--taxi-yellow); border-radius: 24px; padding: 14px 16px;
+            width: calc(100% - 96px); max-width: 540px; background: rgba(15, 15, 15, 0.96);
+            border: 2px solid var(--taxi-yellow); border-radius: 22px; padding: 14px 16px;
             display: flex; align-items: center; gap: 14px;
             box-shadow: 0 12px 34px rgba(0, 0, 0, 0.9), 0 0 20px rgba(255, 202, 8, 0.25);
             z-index: 9990; box-sizing: border-box; transition: opacity 0.2s ease, transform 0.2s ease;
         }
         .pwa-banner.hidden { opacity: 0; pointer-events: none; transform: translate(-50%, 20px); }
         .pwa-icon-box {
-            width: 52px; height: 58px; background: var(--taxi-yellow); border-radius: 14px;
-            display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 0 14px rgba(255, 202, 8, 0.5);
+            grid-area: icon;
+            width: 50px; height: 50px; background: var(--taxi-yellow); border-radius: 14px;
+            display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 0 14px rgba(255, 202, 8, 0.45);
         }
-        .pwa-icon-inner { width: 32px; height: 42px; background: #ffffff; border-radius: 8px; display: flex; align-items: center; justify-content: center; }
-        .pwa-icon-inner svg { width: 20px; height: 20px; stroke: #f59e0b; stroke-width: 3; }
-        .pwa-content { flex: 1; min-width: 0; text-align: left; }
-        .pwa-title { font-size: 16.5px; font-weight: 900; color: #ffffff; margin: 0 0 3px 0; line-height: 1.2; }
-        .pwa-desc { font-size: 12.5px; font-weight: 600; color: #d1d5db; margin: 0; line-height: 1.3; }
+        .pwa-icon-inner { width: 30px; height: 34px; background: #ffffff; border-radius: 8px; display: flex; align-items: center; justify-content: center; }
+        .pwa-icon-inner svg { width: 19px; height: 19px; stroke: #f59e0b; stroke-width: 3; }
+        .pwa-content { grid-area: content; flex: 1; min-width: 0; text-align: left; }
+        .pwa-title { font-size: 16px; font-weight: 900; color: #ffffff; margin: 0 0 3px 0; line-height: 1.2; }
+        .pwa-desc { font-size: 12.5px; font-weight: 600; color: #d1d5db; margin: 0; line-height: 1.35; }
         .pwa-install-btn {
+            grid-area: btn;
             background: linear-gradient(135deg, var(--taxi-yellow), var(--taxi-orange)); color: #000000;
-            border: none; border-radius: 14px; padding: 12px 16px; font-size: 13px; font-weight: 900;
+            border: none; border-radius: 14px; padding: 12px 18px; font-size: 13px; font-weight: 900;
             cursor: pointer; white-space: nowrap; flex-shrink: 0; box-shadow: 0 4px 14px rgba(255, 202, 8, 0.4);
+            letter-spacing: 0.3px;
         }
         .pwa-close-btn {
-            background: rgba(255, 255, 255, 0.08); color: #9ca3af; border: 1px solid rgba(255, 255, 255, 0.14);
+            grid-area: close;
+            background: rgba(255, 255, 255, 0.08); color: #d1d5db; border: 1px solid rgba(255, 255, 255, 0.16);
             width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
             font-size: 13px; font-weight: bold; cursor: pointer; flex-shrink: 0; padding: 0; line-height: 1;
         }
@@ -347,8 +351,8 @@
             .hero-main-content { transform: translateY(-3vh); } 
             .anim-text { font-size: 24px; }
             .btn-container { flex-direction: column; align-items: center; gap: 12px; margin: 15px 0; }
-            .my-btn { width: 90%; height: 75px; font-size: 17px; }
-            .sticky-call { width: 45px; height: 45px; font-size: 20px; bottom: 15px; right: 12px; }
+            .my-btn { width: 82%; max-width: 280px; height: 74px; font-size: 17px; }
+            .sticky-call { width: 46px; height: 46px; font-size: 20px; bottom: 14px; right: 12px; }
             .copy-number-wrapper { padding: 8px 20px; gap: 10px; border-radius: 30px; margin-top: 5px; }
             .copy-icon { font-size: 20px; }
             .number-text { font-size: 22px; }
@@ -356,15 +360,37 @@
             .copy-instruction .arrow-up { width: 26px; height: 26px; margin-bottom: 2px; }
 
             .pwa-banner {
-                left: 10px; right: 64px; bottom: 12px; width: auto; max-width: none;
-                transform: none; padding: 11px 12px; gap: 10px; border-radius: 20px;
+                left: 12px;
+                right: 68px;
+                bottom: 12px;
+                width: auto;
+                max-width: none;
+                transform: none;
+                padding: 12px;
+                border-radius: 18px;
+                display: grid;
+                grid-template-columns: 42px 1fr 26px;
+                grid-template-areas:
+                    "icon content close"
+                    "btn btn btn";
+                align-items: center;
+                column-gap: 10px;
+                row-gap: 10px;
             }
             .pwa-banner.hidden { transform: translateY(20px); }
-            .pwa-icon-box { width: 44px; height: 50px; border-radius: 12px; }
-            .pwa-icon-inner { width: 26px; height: 34px; border-radius: 6px; }
-            .pwa-title { font-size: 14px; }
-            .pwa-desc { font-size: 11px; }
-            .pwa-install-btn { padding: 10px 12px; font-size: 11.5px; border-radius: 12px; }
+            .pwa-icon-box { width: 42px; height: 42px; border-radius: 11px; }
+            .pwa-icon-inner { width: 25px; height: 28px; border-radius: 6px; }
+            .pwa-icon-inner svg { width: 16px; height: 16px; }
+            .pwa-title { font-size: 14.5px; margin: 0 0 2px 0; white-space: nowrap; }
+            .pwa-desc { font-size: 11.5px; line-height: 1.35; color: #e5e7eb; }
+            .pwa-close-btn { align-self: start; width: 26px; height: 26px; font-size: 12px; }
+            .pwa-install-btn {
+                width: 100%;
+                padding: 10px 14px;
+                font-size: 12.5px;
+                border-radius: 11px;
+                text-align: center;
+            }
 
             .about-wrap { padding: 40px 0; } 
             .about-box { 
@@ -406,7 +432,7 @@
     </header>
 
     <main>
-        <section class="hero">
+        <section class="hero" id="ara">
             <video autoplay loop muted playsinline id="hero-vid" class="hero-video-bg">
                 <source src="ana-sayfa-1.mp4" type="video/mp4">
             </video>
@@ -419,12 +445,12 @@
                     <div class="anim-text g1">7/24 <span style="color:#00ff88">Lüks</span> Ulaşım 🛡️</div>
                 </div>
 
-                <div class="btn-container">
-                    <a href="tel:+905457602304" class="my-btn btn-call" aria-label="Hemen Taksi Çağır" onclick="gtag('event', 'conversion', {'send_to': 'AW-16894468875/iZ9vCNHC1aMaEIvG9Pc-'});">📞 HEMEN ARA <small style="display:block; font-size:12px;">Tıkla ve Çağır</small></a>
-                    <a href="https://wa.me/905457602304" target="_blank" class="my-btn btn-wp" aria-label="WhatsApp Üzerinden Konum Gönder">💬 WHATSAPP <small style="display:block; font-size:12px;">Konum Gönder</small></a>
+                <div class="btn-container" id="konum">
+                    <a href="tel:+905457602304" class="my-btn btn-call" aria-label="Hemen Taksi Çağır">📞 HEMEN ARA <small style="display:block; font-size:12px;">Tıkla ve Çağır</small></a>
+                    <a href="https://wa.me/905457602304" target="_blank" rel="noopener noreferrer" class="my-btn btn-wp" aria-label="WhatsApp Üzerinden Konum Gönder">💬 WHATSAPP <small style="display:block; font-size:12px;">Konum Gönder</small></a>
                 </div>
 
-                <div class="copy-number-wrapper" onclick="copyNumber(); gtag('event', 'conversion', {'send_to': 'AW-16894468875/iZ9vCNHC1aMaEIvG9Pc-'});" aria-label="Telefon Numarasını Kopyala">
+                <div class="copy-number-wrapper" onclick="copyNumber();" aria-label="Telefon Numarasını Kopyala">
                     <div class="copy-icon" aria-hidden="true">📋</div>
                     <div class="number-text">0545 760 23 04</div>
                     <div class="copy-feedback" id="copyFeedback">Kopyalandı</div>
@@ -439,7 +465,7 @@
             </div>
         </section>
 
-        <a href="tel:+905457602304" class="sticky-call" aria-label="Hızlı Arama Butonu" onclick="gtag('event', 'conversion', {'send_to': 'AW-16894468875/iZ9vCNHC1aMaEIvG9Pc-'});">📞</a>
+        <a href="tel:+905457602304" class="sticky-call" aria-label="Hızlı Arama Butonu">📞</a>
 
         <!-- ANA EKRANA EKLE BAR (PWA) -->
         <aside id="pwaBanner" class="pwa-banner hidden" aria-label="Uygulama Yükleme Bildirimi">
@@ -452,7 +478,7 @@
             </div>
             <div class="pwa-content">
                 <p class="pwa-title" id="pwaTitle">Ana Ekrana Ekle</p>
-                <p class="pwa-desc" id="pwaDesc">Taksi çağırmak ve hizmetlerimiz için cihazınıza yükleyin.</p>
+                <p class="pwa-desc" id="pwaDesc">Tek dokunuşla 7/24 hızlı taksi çağırın.</p>
             </div>
             <button type="button" id="pwaInstallBtn" class="pwa-install-btn" onclick="triggerPWAInstall()">HEMEN YÜKLE</button>
             <button type="button" id="pwaCloseBtn" class="pwa-close-btn" aria-label="Bildirimi Kapat" onclick="closePwaBanner()">✕</button>
@@ -462,7 +488,7 @@
         <div id="iosPwaModal" class="ios-pwa-overlay" onclick="if(event.target===this) closeIosPwaModal()" role="dialog" aria-modal="true">
             <div class="ios-pwa-card">
                 <h4 id="iosPwaTitle"> iPhone Ana Ekranına Ekle</h4>
-                <p>Apple güvenlik kuralları gereği iPhone cihazlarda uygulamayı ana ekranınıza eklemek için şu 2 adımı uygulayın:</p>
+                <p>Apple güvenlik kuralları gereği iPhone cihazlarda kısayolu ana ekranınıza eklemek için şu 2 adımı izleyin:</p>
                 <div class="ios-step-box">
                     <div class="ios-step-item">
                         <div class="ios-step-badge">1</div>
@@ -496,7 +522,7 @@
                 <div class="why-us-card">
                     <h3>Neden Bizi Seçmelisiniz?</h3>
                     <ul class="why-us-list">
-                        <li><span aria-hidden="true">🚀</span> <b>Anında Yanınızda:</b> Elazığ'nın en hızlı VIP ağı.</li>
+                        <li><span aria-hidden="true">🚀</span> <b>Anında Yanınızda:</b> Elazığ'ın en hızlı VIP ağı.</li>
                         <li><span aria-hidden="true">🧼</span> <b>Hijyen Garantisi:</b> Her yolculuk sonrası dezenfekte edilen araçlar.</li>
                         <li><span aria-hidden="true">💎</span> <b>Kişiye Özel:</b> Sadece ulaşım değil, kalite sağlıyoruz.</li>
                     </ul>
@@ -532,7 +558,7 @@
 
     <footer>
         <div style="font-size:15px; color:#bbb; max-width:900px; margin:0 auto; line-height:1.8;">
-            <b>Gizlilik & KVKK:</b> elazig-taksi.com olarak paylaştığınız telefon numaraları sadece ulaşım hizmeti için kullanılır. Bilgileriniz KVKK kapsamında korunmaktadır.
+            <b>Gizlilik & KVKK:</b> taksi-elazig.com olarak paylaştığınız telefon numaraları sadece ulaşım hizmeti için kullanılır. Bilgileriniz KVKK kapsamında korunmaktadır.
         </div>
         <div style="margin-top:40px; color:var(--taxi-yellow); font-weight:bold; font-size: 14px; letter-spacing:1px;">© 2026 Fatih Çiçek - Elazığ'ın VIP Hattı</div>
     </footer>
@@ -624,7 +650,6 @@
             let deferredPrompt = null;
             const pwaBanner = document.getElementById('pwaBanner');
 
-            // 1. Standalone (Zaten yüklü mü?) Kontrolü
             function standaloneMu() {
                 try {
                     return (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
@@ -633,7 +658,6 @@
 
             const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 
-            // 2. Banner'ı Gösterme Mantığı
             function checkPwaBanner() {
                 if (!standaloneMu() && sessionStorage.getItem('pwa_closed') !== '1') {
                     if (pwaBanner) {
@@ -642,19 +666,16 @@
                 }
             }
 
-            // 3. Android/PC için paket hazırlandığında yakala
             window.addEventListener('beforeinstallprompt', (e) => {
                 e.preventDefault();
                 deferredPrompt = e;
                 checkPwaBanner(); 
             });
 
-            // 4. iOS (iPhone) için direkt banner'ı göster (Paket gelmez çünkü)
             if (isIOS) {
                 setTimeout(checkPwaBanner, 500);
             }
 
-            // 5. Butona tıklandığında çalışacak Eylem
             window.triggerPWAInstall = function() {
                 if (isIOS && !standaloneMu()) {
                     const iosModal = document.getElementById('iosPwaModal');
@@ -699,12 +720,11 @@
                     navigator.serviceWorker.register('sw.js').catch(() => {});
                 });
             }
-        }); // DOMContentLoaded sonu
+        });
 
         // Güvenlik Önlemleri
         document.addEventListener('contextmenu', function (e) { e.preventDefault(); });
         document.addEventListener('dragstart', function (e) { e.preventDefault(); });
-        document.addEventListener('copy', function (e) { e.preventDefault(); });
         document.addEventListener('keydown', function (e) {
             const k = e.key ? e.key.toUpperCase() : '';
             if (k === 'F12') { e.preventDefault(); }
