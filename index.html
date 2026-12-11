@@ -272,7 +272,7 @@
             font-size: 13px; font-weight: bold; cursor: pointer; flex-shrink: 0; padding: 0; line-height: 1;
         }
 
-        /* MANUEL YÜKLEME MODALI (iOS & YEDEK ANDROID) */
+        /* İOS (İPHONE) MANUEL YÜKLEME MODALI CSS */
         .ios-pwa-overlay {
             position: fixed; inset: 0; background: rgba(15, 23, 42, 0.86);
             backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
@@ -477,19 +477,19 @@
             <button type="button" id="pwaCloseBtn" class="pwa-close-btn" aria-label="Bildirimi Kapat" onclick="closePwaBanner()">✕</button>
         </aside>
 
-        <!-- MANUEL YÜKLEME BİLGİLENDİRME MODALI -->
+        <!-- SADECE İOS (İPHONE) İÇİN BİLGİLENDİRME MODALI -->
         <div id="iosPwaModal" class="ios-pwa-overlay" onclick="if(event.target===this) closeIosPwaModal()" role="dialog" aria-modal="true">
             <div class="ios-pwa-card">
-                <h4 id="iosPwaTitle">Ana Ekrana Ekle</h4>
-                <p id="iosPwaSubtitle">Kısayolu ana ekranınıza eklemek için şu 2 adımı izleyin:</p>
-                <div class="ios-step-box" id="iosStepBox">
+                <h4 id="iosPwaTitle"> iPhone Ana Ekranına Ekle</h4>
+                <p>Uygulamayı iPhone ana ekranınıza eklemek için şu 2 adımı izleyin:</p>
+                <div class="ios-step-box">
                     <div class="ios-step-item">
                         <div class="ios-step-badge">1</div>
-                        <div id="pwaStep1">Safari ekranının altındaki <strong>Paylaş (Yukarı Ok)</strong> simgesine dokunun.</div>
+                        <div>Ekranın sağ üst köşesindeki <strong>Paylaş (Yukarı Ok 📤)</strong> butonuna dokunun.</div>
                     </div>
                     <div class="ios-step-item">
                         <div class="ios-step-badge">2</div>
-                        <div id="pwaStep2">Açılan menüden <strong>"Ana Ekrana Ekle"</strong> seçeneğine basıp <strong>"Ekle"</strong> deyin.</div>
+                        <div>Açılan menüden <strong>"Diğer"</strong> seçeneklerine girip <strong>"Ana Ekrana Ekle (➕)"</strong> butonuna basın ve <strong>"Ekle"</strong> deyin.</div>
                     </div>
                 </div>
                 <button type="button" class="ios-pwa-close-btn" onclick="closeIosPwaModal()">ANLADIM, KAPAT</button>
@@ -638,7 +638,7 @@
             }
 
             /* =====================================================================
-               ANA EKRANA EKLE (PWA) MANTIĞI - HER CİHAZDA GÖRÜNÜR
+               DOĞRUDAN UYGULAMA İNDİRME MANTIĞI
                ===================================================================== */
             let deferredPrompt = null;
             const pwaBanner = document.getElementById('pwaBanner');
@@ -665,27 +665,20 @@
                 checkPwaBanner();
             });
 
-            setTimeout(checkPwaBanner, 600);
-
-            function openManualModal() {
-                const modal = document.getElementById('iosPwaModal');
-                const title = document.getElementById('iosPwaTitle');
-                const step1 = document.getElementById('pwaStep1');
-                const step2 = document.getElementById('pwaStep2');
-
-                if (!isIOS) {
-                    if (title) title.textContent = 'Ana Ekrana Ekle';
-                    if (step1) step1.innerHTML = 'Tarayıcının sağ üst köşesindeki <strong>Üç Nokta (⋮)</strong> menüsüne dokunun.';
-                    if (step2) step2.innerHTML = 'Açılan listeden <strong>"Ana ekrana ekle"</strong> veya <strong>"Uygulamayı yükle"</strong> seçeneğine basın.';
-                }
-
-                if (modal) {
-                    modal.style.display = 'flex';
-                    requestAnimationFrame(() => { modal.classList.add('show'); });
-                }
+            if (isIOS) {
+                setTimeout(checkPwaBanner, 500);
             }
 
             window.triggerPWAInstall = function() {
+                if (isIOS && !standaloneMu()) {
+                    const modal = document.getElementById('iosPwaModal');
+                    if (modal) {
+                        modal.style.display = 'flex';
+                        requestAnimationFrame(() => { modal.classList.add('show'); });
+                    }
+                    return;
+                }
+
                 if (deferredPrompt) {
                     deferredPrompt.prompt();
                     deferredPrompt.userChoice.then((choiceResult) => {
@@ -694,9 +687,7 @@
                         }
                         deferredPrompt = null;
                     });
-                    return;
                 }
-                openManualModal();
             };
 
             window.closePwaBanner = function() {
